@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meiliona — دعم الثيم | Theme Support</title>
+<meta name="description" content="دعم ثيم ميليونا لمتاجر سلة: التواصل، دليل الإعداد، والأسئلة الشائعة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600&family=Archivo:wght@400;500;600&family=Poppins:wght@500&family=Readex+Pro:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--burg:#400000;--burg-2:#5a0d12;--ink:#0b0808;--surface:#140f0f;--line:rgba(243,237,230,.12);--cream:#f3ede6;--muted:rgba(243,237,230,.68);--disp:"Poppins",sans-serif;--body:"Archivo",sans-serif}
+html[lang="ar"]{--disp:"Alexandria",sans-serif;--body:"Readex Pro",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:var(--body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+html[lang="ar"] [lang="en"],html[lang="en"] [lang="ar"]{display:none!important}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,8,8,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:block;width:150px;color:var(--cream)}
+.logo svg{display:block;width:100%;height:auto}
+nav{display:flex;align-items:center;gap:28px;font-size:14px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--cream)}
+.lang{border:1px solid var(--line);background:none;color:var(--cream);font:500 13px var(--body);padding:8px 16px;border-radius:999px;cursor:pointer}
+.lang:hover{border-color:var(--cream)}
+.hero{position:relative;overflow:hidden;padding:110px 0 90px}
+.hero:before{content:"";position:absolute;inset:-40% -10% auto auto;width:900px;height:900px;background:radial-gradient(closest-side,rgba(64,0,0,.95),rgba(64,0,0,0));pointer-events:none}
+html[dir="rtl"] .hero:before{inset:-40% auto auto -10%}
+.hero .wrap{position:relative}
+.eyebrow{font:500 13px var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+html[lang="ar"] .eyebrow{letter-spacing:0}
+h1{font:500 clamp(44px,7vw,88px)/1 var(--disp);letter-spacing:-.03em;margin:20px 0 24px;max-width:13ch}
+html[lang="ar"] h1{font-weight:600;line-height:1.3;letter-spacing:0}
+.lead{font-size:18px;color:var(--muted);max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font:600 13px var(--body);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--cream)}
+html[lang="ar"] .btn{letter-spacing:0;font-weight:500;font-size:14px}
+.btn.primary{background:var(--burg);border-color:var(--burg)}
+.btn.primary:hover{background:var(--burg-2);border-color:var(--burg-2)}
+.btn.ghost:hover{background:var(--cream);color:var(--ink)}
+.btn svg{width:18px;height:18px}
+section{padding:90px 0;border-top:1px solid var(--line)}
+h2{font:500 clamp(30px,4vw,44px)/1.1 var(--disp);letter-spacing:-.02em;margin:14px 0 40px}
+html[lang="ar"] h2{font-weight:600;line-height:1.4;letter-spacing:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);padding:28px}
+.card h3{font:500 18px/1.3 var(--disp);margin-bottom:8px}
+html[lang="ar"] .card h3{font-weight:600;line-height:1.6}
+.card p{color:var(--muted);font-size:15px}
+.card a.link{display:inline-block;margin-top:14px;font-weight:500;text-underline-offset:4px}
+.card .ic{width:40px;height:40px;display:grid;place-items:center;background:var(--burg);margin-bottom:20px}
+.card .ic svg{width:20px;height:20px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.steps{counter-reset:s;display:grid;gap:16px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:20px;background:var(--surface);border:1px solid var(--line);padding:28px}
+.step:before{counter-increment:s;content:counter(s,decimal-leading-zero);font:500 22px var(--disp);color:var(--cream);opacity:.45}
+.step h3{font:500 19px/1.3 var(--disp);margin-bottom:8px}
+html[lang="ar"] .step h3{font-weight:600;line-height:1.6}
+.step p,.step li{color:var(--muted);font-size:15px}
+.step ul{margin-top:10px;padding-inline-start:20px;display:grid;gap:6px}
+.step b{color:var(--cream);font-weight:500}
+.blocks{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.blocks .card small{display:block;margin-top:12px;font-size:13px;color:var(--cream);opacity:.85}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;font:500 18px/1.4 var(--disp)}
+html[lang="ar"] summary{font-weight:600;line-height:1.7}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:300 26px var(--body);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:12px;max-width:760px}
+.contact-band{background:var(--burg);padding:70px 0;border:0}
+.contact-band .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.contact-band h2{margin:0}
+.contact-band .btn.primary{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+footer{padding:32px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media (max-width:860px){.grid3,.blocks{grid-template-columns:1fr}nav a{display:none}.hero{padding:80px 0 70px}section{padding:70px 0}.step{grid-template-columns:1fr;gap:8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Meiliona"><svg viewBox="0 0 2084 334" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M253.8 333C231.1 328.9 214.2 317.5 201 297.3C195.4 288.8 191.4 277 180.9 237.5C177 222.7 169.7 195.7 164.9 177.5C160 159.3 153.9 136.6 151.4 127C140.8 86.1 139.4 82.2 134 77.7C124.6 69.8 111.5 75.8 104.1 91.3C97.6 104.9 93.7 123.4 91.6 150C91 158.1 92.6 178.3 95.5 197.7C99.5 225.5 100.4 244 98.6 261.2C95.9 286.8 88.3 323.6 84.4 329.5L82.8 332 L41.4 332C13.3 332 0 331.7 0 331C0 329.9 10.8 299.2 24.2 262C28.1 251.3 35.3 231 40.2 217C45.1 203 51.6 184.5 54.7 176C57.7 167.5 62.4 154.2 65 146.5C67.7 138.8 72.2 126 75 118C77.9 110 81.8 98.8 83.7 93C97.5 51.5 109.2 32.3 128.9 19.1C141 11.1 150.6 8 163.4 8C177.7 8 188.1 11.6 199.3 20.4C213.3 31.3 219.5 43.7 228.6 79C230.6 86.4 235 102.6 238.5 115C242 127.4 247.4 146.7 250.6 158C278.1 256.6 278.6 258.3 286.5 264.7C294.7 271.5 303 271 310 263.4C317.4 255.3 319.1 241.4 314.4 225.4C311.7 216.1 305.6 202 302 197C296.4 189.2 282.8 163.9 280 156.2C267.3 121.2 270.2 81.8 287.7 50.1C296.6 34 309.3 21.4 324.6 13.7C355 -1.7 395.1 14.7 407.9 47.8C410.5 54.7 416.3 76.2 422 100.5C423.2 105.5 425.5 115.1 427.1 122C436.9 163 439.6 174.4 450 220.5C453.9 237.6 459.1 260.3 461.6 271C469.4 304.5 475 329.4 475 330.8C475 331.7 466 332 433.1 332L391.2 332 L388.7 329C387.3 327.4 385.2 323.4 384 320.3C380.6 311.6 371 271.4 357.6 210C350.7 178.8 345.5 155.2 336.3 114.5C329 81.6 326.5 76.7 316.3 74.5C310.8 73.4 303.1 77.6 298.8 84.1C294.4 90.8 293.2 94.6 292.1 104.6C289.5 126.9 296.3 148.7 316 181.5C333.2 210.1 338.6 229.7 336.1 254.9C333.6 279.6 325.3 297.9 309.6 313.5C295.2 327.7 271.1 336.2 253.8 333ZM1676.9 332.4C1652.2 328 1634.2 313.4 1621.5 287.7C1616.2 277 1605 248.3 1593.5 216.5C1588.2 201.9 1585.1 193.5 1577.7 174C1575.7 168.8 1570.6 154.8 1566.4 143C1549.9 96.7 1546.1 86.8 1543.5 83.4C1534.9 72.1 1521.1 73.8 1514.1 87C1508.3 97.9 1507.9 110.2 1512.7 132C1515.3 143.9 1515.6 145 1521 158.5C1527.4 174.7 1540.2 211.8 1542.6 221C1544 226.2 1546.3 237.9 1547.7 247C1550 261.7 1550.3 267.3 1550.7 298.2L1551.2 333 L1518.1 333L1485 333 L1485 222.8C1485 95.8 1485.2 91.4 1492.7 67.5C1504.1 31 1530 8 1559.5 8C1584.4 8.1 1606.7 23.4 1619.7 49.5C1623.8 57.6 1635.1 85.2 1642 103.5C1645.2 112.1 1657.7 143.6 1667.1 166.7C1669.6 172.9 1674.4 185.5 1693.2 234.5C1707.3 271.5 1710 276.3 1718.8 281.3C1729.9 287.5 1741.6 283.5 1746.4 271.8C1751.6 259.5 1748.7 242.7 1733 194.5C1718.4 149.7 1716.8 135.9 1717.2 63L1717.5 13.5 L1750.4 13.2C1768.6 13.1 1783.8 13.4 1784.2 13.8C1784.7 14.3 1785.1 61 1785.1 118.1C1785.1 206.8 1784.9 223.1 1783.6 232.5C1781.5 246.7 1778.7 259.5 1775.6 269.3C1764.1 304.2 1736.2 328 1700.6 332.9C1690.9 334.3 1686.5 334.2 1676.9 332.4ZM898 331.9C884.3 331.3 881.4 330.9 873 328.2C858.3 323.4 847.5 315.4 839.9 303.7C836.6 298.6 832.3 287.7 830.6 279.8C830.1 277.5 829.8 180 830 40.7L830 13 L861.2 13.2L892.5 13.5 L892.8 86C893.1 159 892.7 170.9 889.4 183.8C887.5 191.4 880.1 206.3 874.3 214.1C871.8 217.6 867.2 223.9 864.1 228C852.9 243.2 848.7 254.7 850.8 264.6C853.8 279 863.1 282.8 892.5 281.6C927.9 280.2 961.3 275.4 1010 265C1021.2 262.5 1027.2 261.8 1036.5 261.7C1047.8 261.5 1048.8 261.7 1054.1 264.3C1065.1 269.8 1071 278.6 1073 292.5C1074.3 301.7 1074.1 330.3 1072.7 331.7C1071.7 332.6 921.3 332.8 898 331.9ZM1089.2 332.1C1088.3 331.6 1088.1 292.6 1088.2 172.4L1088.5 13.5 L1122 13.5L1155.5 13.5 L1155.8 171.9C1155.9 281.9 1155.7 330.7 1155 331.4C1153.7 332.7 1091.1 333.3 1089.2 332.1ZM1286.5 331.9C1260.6 331.2 1254.5 330.2 1238.6 324C1212.4 313.8 1188.5 290.3 1177.8 264.4C1173.7 254.5 1170.8 243.9 1168.3 230.5C1166.3 219.4 1165.4 160.2 1166.9 141.6C1170.3 101.6 1181.5 72.5 1202.4 49.5C1216.8 33.7 1235.5 22.4 1256.7 16.7L1268.5 13.6 L1319.4 13.2C1374 12.9 1377.1 13.1 1393 18.2C1415.4 25.3 1438.4 44.3 1451.4 66.4C1461.3 83.1 1468.4 105.3 1471.4 128.4C1475.1 156.3 1474.3 212 1469.9 233C1462.5 269 1447.9 293.2 1422.9 311.1C1403.8 324.8 1386.2 330.9 1364 331.6C1337.8 332.4 1309.2 332.5 1286.5 331.9ZM545.2 330.5C516.2 325.9 493.3 312.3 479.1 291C472.1 280.6 469.7 274.4 467.4 261.8C465 247.8 467.3 227.9 472.8 216C480.9 198.3 503.1 180.2 523.6 174.5C532.2 172.1 538 169.9 538 169C538 167.5 532.4 166 519 164C503.9 161.6 485.8 157.2 476.9 153.6C467.1 149.7 460.2 144.9 452.9 137.2C441.5 125 437.1 112.7 438.3 96.2C439.6 79.2 445.5 64.1 456.3 50.8C467.8 36.5 480.9 27.1 498.1 20.7C518.6 13.1 510.8 13.5 631.5 13.5L739.5 13.5 L739.4 29.5C739.3 47.6 738.1 53.6 732.8 61.6C728.6 67.8 722 72.3 713.7 74.4C707.8 75.8 697 76 611.2 76C553.2 76 511.1 76.4 504.9 77C476.8 79.8 462 89.8 462 106C462 118.5 471.1 128 488.1 133.2L495.5 135.4 L602.5 136C714.9 136.6 712.2 136.5 721 141C726.1 143.7 733.6 151.8 736.2 157.5C738 161.5 738.4 164.4 738.5 171.5C738.5 179.7 738.2 181.1 735.2 187.2C730.4 197 722.1 203.3 710.8 206C708.2 206.6 675.1 207 625 207C579.7 207 538.5 207.5 532.3 208C511 209.9 496.7 216.8 490.5 228.2C481.7 244.2 492.5 259.9 516.7 266C529.5 269.3 546.8 269.9 634 269.8C700.5 269.8 719.5 270.1 722.9 271.1C729.3 273 736.5 279.9 738.7 286.3C740.2 290.7 740.5 294.7 740.5 311.5L740.5 331.5 L647 331.6C574.9 331.7 551.6 331.5 545.2 330.5ZM754.7 331.2C754.4 330.6 754.6 30 754.9 17.2L755 13 L785.9 13C813.1 13 816.9 13.2 817.4 14.6C818.2 16.6 818.2 328.4 817.4 330.4C816.9 331.8 813.1 332 786 332C769 332 754.9 331.7 754.7 331.2ZM1765.5 330.2C1765.9 329.3 1771.2 314.1 1777.2 296.5C1783.2 278.9 1790 259.3 1792.2 253C1794.4 246.7 1800.7 228.2 1806.2 212C1827.5 149.1 1834.6 128.5 1845.5 98C1859.9 57.7 1864.2 48.3 1873.8 36.3C1882.9 25 1888.8 20.2 1900.6 14.2C1912.3 8.3 1926.6 6.4 1939.2 9.1C1951.4 11.7 1966.4 21.5 1974.3 31.8C1979.9 39.3 1986.9 55.1 1995.3 79.5C2005.4 108.9 2029.8 177.9 2043.1 214.5C2049.3 231.8 2066.5 280.8 2077 311.5C2080.2 320.9 2083.1 329.3 2083.5 330.2C2084.2 331.9 2081.6 332 2038.2 332C2002.7 332 1992 331.7 1991.2 330.8C1986.5 325 1978.5 302.8 1962.4 250.5C1951 213.4 1946.1 198 1945.5 197C1944.6 195.6 1852 195.6 1852 197C1852 197.6 1852.9 207.1 1854.1 218.3C1855.8 234.6 1856.1 242.2 1855.7 258C1854.9 285.8 1849.6 319.1 1844.5 329.1L1842.9 332 L1803.9 332C1767 332 1764.8 331.9 1765.5 330.2ZM1345 273.5C1364.2 270.7 1377.8 266.2 1394.2 256.9C1411.7 247.1 1424 236.3 1435.7 220.6C1444.3 209.1 1445.2 207.5 1449.3 196.1C1452.2 188.1 1452.4 186.6 1452.5 174C1452.5 161.3 1452.3 160 1449.3 151.7C1441.7 130.6 1420.5 107.3 1394.9 91.9C1383.6 85.1 1367.3 78.6 1354 75.4C1343.5 72.9 1340.7 72.7 1322 72.6C1298.7 72.6 1289.9 73.8 1272.8 79.4C1250.6 86.6 1233.4 97.2 1216.9 113.9C1185.6 145.4 1178.9 171.8 1193.9 205.3C1197.5 213.3 1210.4 229.5 1220.6 238.8C1245.8 261.9 1281.4 274.4 1323 274.8C1329.3 274.9 1339.2 274.3 1345 273.5ZM1937.3 172.2C1938.3 170.5 1914.8 94.4 1911.4 88.4C1908.4 83 1901.2 76.5 1896.5 75C1891.9 73.5 1884.7 74.1 1879.7 76.5C1870.9 80.6 1863.8 94.9 1857 122C1852.5 139.7 1851 150.4 1851 163.7L1851 173 L1893.9 173C1917.6 173 1937.1 172.7 1937.3 172.2ZM2024 56.6C2012.8 51.7 2006.5 41.9 2006.5 29.5C2006.6 17.5 2012.2 8.6 2023.2 2.8C2026.7 1 2029.2 0.6 2036 0.6C2043.3 0.5 2045.2 0.9 2049.6 3.2C2059.6 8.5 2067 19.8 2067 29.9C2067 36.4 2063.2 45.6 2058.6 50.4C2050.3 58.9 2035.5 61.5 2024 56.6ZM2044.3 49.7C2059.6 43.2 2062.6 24.5 2050 13.8C2042.1 7 2033.6 6.7 2023.9 12.9C2018.7 16.2 2014 24.1 2014 29.7C2014 36.8 2019.6 45.6 2026.3 48.9C2031.2 51.3 2039.4 51.7 2044.3 49.7ZM2025 30.5C2025 22.5 2025.1 15.7 2025.2 15.2C2025.4 14.8 2029.6 14.5 2034.6 14.5C2042.2 14.5 2044.2 14.8 2045.9 16.4C2048.9 19.1 2048.8 26.2 2045.8 29.2L2043.7 31.3 L2046.8 37.5C2048.6 40.8 2050 43.9 2050 44.3C2050 44.8 2048.3 45 2046.2 44.8C2042.8 44.5 2042.3 44 2039.5 38.8C2037.2 34.4 2036 33 2034.2 33C2032.2 33 2032 33.5 2032 38.4C2032 44 2031.2 45 2026.9 45C2025.1 45 2025 44.1 2025 30.5ZM2039.4 26.4C2041.3 25.7 2041.5 22.9 2039.8 21.2C2039.1 20.5 2037.1 20 2035.3 20C2032.2 20 2032 20.2 2032 23.5C2032 26.7 2032.2 27 2034.9 27C2036.5 27 2038.5 26.7 2039.4 26.4Z"/></svg></a>
+    <nav>
+      <a href="#contact"><span lang="ar">التواصل</span><span lang="en">Contact</span></a>
+      <a href="#guide"><span lang="ar">دليل الإعداد</span><span lang="en">Setup guide</span></a>
+      <a href="#faq"><span lang="ar">الأسئلة الشائعة</span><span lang="en">FAQ</span></a>
+      <button class="lang" id="lang" type="button">English</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="ar">ثيم ميليونا لمتاجر سلة</span><span lang="en">Meiliona theme for Salla</span></p>
+      <h1><span lang="ar">كيف نقدر نساعدك؟</span><span lang="en">How can we help?</span></h1>
+      <p class="lead"><span lang="ar">كل ما تحتاجه لإعداد ثيم ميليونا وتخصيصه، مع تواصل مباشر معنا إذا احتجت أي مساعدة.</span><span lang="en">Everything you need to set up and customise the Meiliona theme, plus a direct line to us whenever you need a hand.</span></p>
+      <div class="cta">
+        <a class="btn primary" href="https://wa.me/201205746880" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span lang="ar">تواصل عبر واتساب</span><span lang="en">Chat on WhatsApp</span></a>
+        <a class="btn ghost" href="#guide"><span lang="ar">ابدأ الإعداد</span><span lang="en">Start setup</span></a>
+      </div>
+    </div>
+  </div>
+
+  <section id="contact">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="ar">التواصل</span><span lang="en">Contact</span></p>
+      <h2><span lang="ar">نحن هنا لمساعدتك</span><span lang="en">We're here to help</span></h2>
+      <div class="grid3">
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg></div>
+          <h3><span lang="ar">واتساب</span><span lang="en">WhatsApp</span></h3>
+          <p class="ltr">+20 120 574 6880</p>
+          <a class="link" href="https://wa.me/201205746880" target="_blank" rel="noopener"><span lang="ar">ابدأ المحادثة</span><span lang="en">Start a chat</span></a>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/></svg></div>
+          <h3><span lang="ar">البريد الإلكتروني</span><span lang="en">Email</span></h3>
+          <p class="ltr">fahesham@icloud.com</p>
+          <a class="link" href="mailto:fahesham@icloud.com?subject=Meiliona%20support"><span lang="ar">أرسل رسالة</span><span lang="en">Send an email</span></a>
+        </div>
+        <div class="card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <h3><span lang="ar">وقت الرد</span><span lang="en">Response time</span></h3>
+          <p><span lang="ar">نرد عادةً خلال 24 ساعة. أرسل رابط متجرك وصورة للمشكلة لنساعدك أسرع.</span><span lang="en">We usually reply within 24 hours. Send your store link and a screenshot so we can help faster.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="ar">دليل الإعداد</span><span lang="en">Setup guide</span></p>
+      <h2><span lang="ar">جهّز متجرك في خطوات بسيطة</span><span lang="en">Set up your store in a few steps</span></h2>
+      <div class="steps">
+        <div class="step"><div>
+          <h3><span lang="ar">فعّل الثيم وافتح المحرر</span><span lang="en">Activate the theme and open the editor</span></h3>
+          <p><span lang="ar">من لوحة تحكم سلة اذهب إلى <b>متجر الثيمات</b>، فعّل ثيم ميليونا ثم اضغط <b>تخصيص</b> لفتح محرر الثيم.</span><span lang="en">In your Salla dashboard go to the <b>Theme store</b>, activate Meiliona, then click <b>Customise</b> to open the theme editor.</span></p>
+        </div></div>
+        <div class="step"><div>
+          <h3><span lang="ar">اختر الشعار</span><span lang="en">Choose your logo</span></h3>
+          <p><span lang="ar">من إعدادات الثيم افتح خيار <b>الشعار</b> واختر واحداً من:</span><span lang="en">In theme settings open <b>Logo</b> and pick one of:</span></p>
+          <ul>
+            <li><span lang="ar"><b>صورة الشعار من إعدادات المتجر</b> — يستخدم شعار متجرك المرفوع في سلة.</span><span lang="en"><b>Store logo image</b> — uses the logo uploaded in your Salla settings.</span></li>
+            <li><span lang="ar"><b>اسم المتجر كنص</b> — يكتب اسم متجرك بخط الثيم، ويمكنك تغييره من <b>نص الشعار</b>.</span><span lang="en"><b>Store name as text</b> — writes your store name in the theme font; change it from <b>Logo text</b>.</span></li>
+          </ul>
+        </div></div>
+        <div class="step"><div>
+          <h3><span lang="ar">حدّد لون علامتك</span><span lang="en">Set your brand colour</span></h3>
+          <p><span lang="ar">غيّر <b>لون العلامة</b> ليطابق هويتك (اللون الافتراضي عنابي #400000). أو فعّل <b>استخدام لون المتجر بدلاً من لون العلامة</b> لاستخدام اللون المحدد في إعدادات متجرك.</span><span lang="en">Change <b>Brand colour</b> to match your identity (default burgundy #400000), or turn on <b>Use store colour instead of brand colour</b> to use the colour from your store settings.</span></p>
+        </div></div>
+        <div class="step"><div>
+          <h3><span lang="ar">رتّب الصفحة الرئيسية</span><span lang="en">Arrange the homepage</span></h3>
+          <p><span lang="ar">أضف أقسام ميليونا من قائمة الأقسام، واسحبها لترتيبها كما تحب. تفاصيل كل قسم في الأسفل.</span><span lang="en">Add the Meiliona blocks from the blocks list and drag them into the order you like. Each block is explained below.</span></p>
+        </div></div>
+        <div class="step"><div>
+          <h3><span lang="ar">اختر شكل الهيدر والفوتر</span><span lang="en">Pick the header and footer style</span></h3>
+          <p><span lang="ar">من <b>تخطيط رأس الصفحة</b> اختر «ميليونا» للشعار في المنتصف والقائمة أسفله. ومن <b>تخطيط أسفل الصفحة</b> اختر بين ميليونا أو أعمدة أو في المنتصف، وأضف <b>العبارة أسفل الشعار</b> إن أردت.</span><span lang="en">Under <b>Header layout</b> choose “Meiliona” for a centred logo with the menu below it. Under <b>Footer layout</b> choose Meiliona, Columns or Centred, and add a <b>tagline under the logo</b> if you like.</span></p>
+        </div></div>
+      </div>
+
+      <h2 style="margin-top:80px"><span lang="ar">أقسام الصفحة الرئيسية</span><span lang="en">Homepage blocks</span></h2>
+      <div class="blocks">
+        <div class="card">
+          <h3><span lang="ar">واجهة الحملة</span><span lang="en">Campaign hero</span></h3>
+          <p><span lang="ar">شرائح بعرض الشاشة مع عنوان وزر، وتنقّل تلقائي بينها.</span><span lang="en">Full-width slides with a title and button, with optional autoplay.</span></p>
+          <small><span lang="ar">مقاس الصورة المقترح: 1920×1080 بكسل</span><span lang="en">Suggested image size: 1920×1080 px</span></small>
+        </div>
+        <div class="card">
+          <h3><span lang="ar">مجموعة منتجات</span><span lang="en">Product collection</span></h3>
+          <p><span lang="ar">اعرض أحدث المنتجات أو الأكثر مبيعاً أو تصنيفاً أو منتجات مختارة، بثلاثة أو أربعة أعمدة، مع عرض أفقي قابل للسحب على الجوال.</span><span lang="en">Show latest, best sellers, a category or hand-picked products in 3 or 4 columns, with a swipe rail on mobile.</span></p>
+          <small><span lang="ar">صور المنتجات: طولية بنسبة 3:4</span><span lang="en">Product images: portrait, 3:4 ratio</span></small>
+        </div>
+        <div class="card">
+          <h3><span lang="ar">بنر تحريري</span><span lang="en">Editorial banner</span></h3>
+          <p><span lang="ar">صورة كبيرة بعنوان ورابط، مع صورة منفصلة للجوال ونص جانبي اختياري.</span><span lang="en">A large image with a title and link, plus an optional mobile image and side text.</span></p>
+          <small><span lang="ar">المقاس المقترح: 1920×800 للشاشات الكبيرة و 800×1000 للجوال</span><span lang="en">Suggested: 1920×800 desktop, 800×1000 mobile</span></small>
+        </div>
+        <div class="card">
+          <h3><span lang="ar">قصة العلامة</span><span lang="en">Brand story</span></h3>
+          <p><span lang="ar">صورة بجانب لوحة باللون العنابي تحكي قصة علامتك، ويمكنك اختيار مكان الصورة يميناً أو يساراً.</span><span lang="en">An image beside a burgundy panel that tells your brand story; choose which side the image sits on.</span></p>
+          <small><span lang="ar">المقاس المقترح: 1080×1300 بكسل</span><span lang="en">Suggested image size: 1080×1300 px</span></small>
+        </div>
+        <div class="card">
+          <h3><span lang="ar">فيديوهات للتسوق</span><span lang="en">Shoppable videos</span></h3>
+          <p><span lang="ar">فيديوهات قصيرة تعمل تلقائياً، وكل فيديو مربوط بمنتج يمكن إضافته للسلة مباشرة.</span><span lang="en">Short autoplaying videos, each linked to a product that can be added to the cart right away.</span></p>
+          <small><span lang="ar">فيديو MP4 طولي 9:16، ويفضّل أقل من 10 ميجابايت</span><span lang="en">Vertical 9:16 MP4, ideally under 10 MB</span></small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <p class="eyebrow"><span lang="ar">الأسئلة الشائعة</span><span lang="en">FAQ</span></p>
+      <h2><span lang="ar">أسئلة يطرحها التجار</span><span lang="en">Questions merchants ask</span></h2>
+      <details><summary><span lang="ar">هل يدعم الثيم العربية والإنجليزية؟</span><span lang="en">Does the theme support Arabic and English?</span></summary><p><span lang="ar">نعم، الثيم يدعم اللغتين بالكامل، ويتحول تلقائياً للاتجاه من اليمين لليسار في العربية مع خطوط مناسبة لكل لغة.</span><span lang="en">Yes. The theme fully supports both languages and switches to right-to-left layout in Arabic, with fonts suited to each language.</span></p></details>
+      <details><summary><span lang="ar">هل يمكنني تغيير الألوان؟</span><span lang="en">Can I change the colours?</span></summary><p><span lang="ar">نعم، غيّر «لون العلامة» من إعدادات الثيم، أو فعّل خيار استخدام لون المتجر.</span><span lang="en">Yes. Change “Brand colour” in theme settings, or switch on the option to use your store colour.</span></p></details>
+      <details><summary><span lang="ar">لماذا لا يظهر شعاري؟</span><span lang="en">Why isn't my logo showing?</span></summary><p><span lang="ar">تأكد أن خيار «الشعار» مضبوط على «صورة الشعار من إعدادات المتجر»، وأن الشعار مرفوع في إعدادات متجرك على سلة.</span><span lang="en">Make sure “Logo” is set to “Store logo image” and that a logo is uploaded in your Salla store settings.</span></p></details>
+      <details><summary><span lang="ar">كيف أربط فيديو بمنتج؟</span><span lang="en">How do I link a video to a product?</span></summary><p><span lang="ar">في قسم «فيديوهات للتسوق» أضف فيديو جديداً، ارفع ملف الفيديو ثم اختر المنتج المرتبط به. سيظهر المنتج مع زر الإضافة للسلة أسفل الفيديو.</span><span lang="en">In the “Shoppable videos” block add a new item, upload the video file, then choose its product. The product appears under the video with an add to cart button.</span></p></details>
+      <details><summary><span lang="ar">هل الثيم مناسب للجوال؟</span><span lang="en">Is the theme mobile friendly?</span></summary><p><span lang="ar">نعم، كل الأقسام مصممة للجوال أولاً، مع قوائم منتجات قابلة للسحب وزر إضافة للسلة واضح في صفحة المنتج.</span><span lang="en">Yes. Every block is designed mobile-first, with swipeable product rails and a clear add to cart button on the product page.</span></p></details>
+      <details><summary><span lang="ar">هل سأحصل على تحديثات؟</span><span lang="en">Will I get updates?</span></summary><p><span lang="ar">نعم، نعمل على تحسين الثيم باستمرار، وتصلك التحديثات عبر سلة.</span><span lang="en">Yes. We keep improving the theme and updates reach you through Salla.</span></p></details>
+    </div>
+  </section>
+
+  <section class="contact-band">
+    <div class="wrap">
+      <h2><span lang="ar">لم تجد إجابتك؟</span><span lang="en">Still need help?</span></h2>
+      <a class="btn primary" href="https://wa.me/201205746880" target="_blank" rel="noopener"><span lang="ar">تحدث معنا الآن</span><span lang="en">Talk to us now</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Meiliona</span>
+    <span><span lang="ar">ثيم لمتاجر سلة</span><span lang="en">A theme for Salla stores</span></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('lang');
+  function set(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';btn.textContent=l==='ar'?'English':'العربية';try{localStorage.setItem('m-lang',l)}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('m-lang')}catch(e){}
+  var q=new URLSearchParams(location.search).get('lang');
+  set(q==='en'||q==='ar'?q:(saved||'ar'));
+  btn.addEventListener('click',function(){set(root.lang==='ar'?'en':'ar')});
+})();
+</script>
+</body>
+</html>
